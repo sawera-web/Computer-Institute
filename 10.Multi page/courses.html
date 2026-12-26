@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses | Computer Institute</title>
+    <link rel="stylesheet" href="Multi.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="image/logoo.jpeg" alt="Computer Institute">
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="admission.html">Admission</a>
+    </nav>
+</header>
+
+<section id="Abot">
+
+    <div class="card">
+        <img src="image/web icon.jpeg" alt="Web Development">
+        <h2>Web Development</h2>
+        <p>Learn HTML, CSS, JavaScript, and Bootstrap to build modern, responsive, and user-friendly websites.</p>
+        <button type="button" onclick="showCourse('web')">Read Now</button>
+    </div>
+
+    <div class="card">
+        <img src="image/graphic icon.jpeg" alt="Graphic Design">
+        <h2>Graphic Design</h2>
+        <p>Learn Photoshop, Illustrator, and CorelDRAW to create creative logos, posters, and professional designs.</p>
+        <button type="button" onclick="showCourse('graphic')">Read Now</button>
+    </div>
+
+    <div class="card">
+        <img src="image/excel icon.jpeg" alt="MS Office">
+        <h2>MS Office</h2>
+        <p>Learn Microsoft Word, Excel, PowerPoint, and Access to create documents and improve your office skills.</p>
+        <button type="button" onclick="showCourse('office')">Read Now</button>
+    </div>
+
+</section>
+
+<!-- Course Details Popup -->
+<div id="coursePopup" class="course-popup">
+
+    <div class="course-popup-content">
+
+        <button type="button" class="popup-close"
+            onclick="closeCourse()" aria-label="Close popup">&times;</button>
+
+        <h2 id="courseTitle"></h2>
+
+        <p id="courseDetails"></p>
+
+        <button type="button" class="popup-done"
+            onclick="closeCourse()">Close</button>
+
+    </div>
+
+</div>
+
+<script src="multi.js"></script>
+
+</body>
+</html>
